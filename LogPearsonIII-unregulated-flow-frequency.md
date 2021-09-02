@@ -1,0 +1,1 @@
+In HEC-FDA the LogPearsonIII utilizes the Shifted Gamma approach to generating values for the inverse cumulative density function. 
