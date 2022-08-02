@@ -19,7 +19,6 @@ The following actions are fully operable as of August 2022:
 
 ## Operable, Not Used 
 The following actions can be completed but are not relevant at this time because the stage-damage compute has not been implemented:
-* Computed stage-damage functions. 
 * Terrain. 
 * Index points.
 * Hydraulics. 
