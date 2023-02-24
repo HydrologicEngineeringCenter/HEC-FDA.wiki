@@ -9,7 +9,6 @@ I pulled an up to date clone of HEC-FDA and Framework to my machine. In my case,
 ![image](https://user-images.githubusercontent.com/64556723/221249547-666a8372-8bf8-4bc8-a61a-fac968f814bd.png)
 
 # Work on a Branch
-# Work on a branch
 Pull requests are cool, so don't commit this straight to main. Start by creating a new branch of HEC-FDA locally. Call it something like CICD/MergeRepositories. In GitHub Desktop: 
 ![image](https://user-images.githubusercontent.com/64556723/221270548-bf8ee4c2-92a0-4143-8b62-7be2aefaa284.png)
 
