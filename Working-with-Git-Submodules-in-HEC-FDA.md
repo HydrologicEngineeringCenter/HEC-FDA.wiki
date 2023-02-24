@@ -17,4 +17,23 @@ Initializing your submodule
 3.In Command prompt, init your submodule. This alerts git that from now on, it needs to recognize that there's a submodule in here. The command is "git submodule init".
 ![image](https://user-images.githubusercontent.com/64556723/221060428-eb18c37b-3517-4dd5-909a-7ca44918f6d2.png)
 
-4.
+4.Now that git knows you have a submodule, lets pull the files down for the first time. In that same command prompt, use "git submodule update".
+![image](https://user-images.githubusercontent.com/64556723/221060660-5f206975-9767-45c9-ab11-e757a49214fe.png)
+
+5.Congrats! The tricky part is done. No more command line. Restart Visual Studio and Open the HEC-FDA solution. You'll notice all your projects load appropriately this time. You can now build, develop, run FDA like you always do. 
+![image](https://user-images.githubusercontent.com/64556723/221060903-fe00c19a-66ae-4d41-9e98-27ea054c03cb.png)
+
+Making Edits to the Submodule
+1. Now you want to make an edit to Framework to test in FDA. Go for it! locally, it's treated as no different than any other project in your solution. Build, Run, debug as usual. To get edits to framework commited to git and pushed to the remote though, there are some minor differences that might cause you some alarm the first time.
+
+2. For demonstration, I'll add a comment somewhere unimportant in framework.
+![image](https://user-images.githubusercontent.com/64556723/221061576-c1054626-3c76-4340-9f31-42ceaeb7ae64.png)
+
+3. Next I'm going to commit that change from visual studio. Notice visual studio respects your submodule by acknowledging multiple repositories. 
+![image](https://user-images.githubusercontent.com/64556723/221061805-8a88971f-c349-4cc4-94c2-1a89b934ad11.png)
+
+4. Push your commit. Notice the pop up window. Something is wrong. Your Framework repository is in a detached state. 
+![image](https://user-images.githubusercontent.com/64556723/221062365-d9efd038-afb0-451a-9f42-504f937dc861.png)
+
+
+
