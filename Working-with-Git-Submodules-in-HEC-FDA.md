@@ -32,8 +32,30 @@ Making Edits to the Submodule
 3. Next I'm going to commit that change from visual studio. Notice visual studio respects your submodule by acknowledging multiple repositories. 
 ![image](https://user-images.githubusercontent.com/64556723/221061805-8a88971f-c349-4cc4-94c2-1a89b934ad11.png)
 
-4. Push your commit. Notice the pop up window. Something is wrong. Your Framework repository is in a detached state. 
+4. Push your commit. Notice the pop up window. Something is wrong. Your Framework repository is in a detached state. That means it's not connected to a branch at all. We want to set it to be a branch. If we set it to main, we'll be committing directly to main, which isn't cool. Let's set it to a new branch. 
 ![image](https://user-images.githubusercontent.com/64556723/221062365-d9efd038-afb0-451a-9f42-504f937dc861.png)
 
+5. To set the new branch for framework, check out the UI for Git Changes. Combobox 1 contains each repository, and Combobox 2 contains the associated branch. Open combobox 2.
+![image](https://user-images.githubusercontent.com/64556723/221065754-4d63bc21-be7d-4325-9c27-c9318e14b889.png)
+
+6. Click the little arrow next to framework to expand the tree. Notice you have one option. Master. We don't want to do that. We'd rather make a pull request. That's our team SOP. Click New Branch at the top instead. 
+![image](https://user-images.githubusercontent.com/64556723/221066012-707a12b8-d528-4618-891c-cbdcf18fc057.png)
+
+7. Now create that new branch. Give it a useful name, select the appropriate repository "Framework" and let it be based on whatever branch you're working on right now, which is that detached head state, so you just have the weird hashed ID you see in the screenshot as a name. 
+![image](https://user-images.githubusercontent.com/64556723/221066257-600da973-30a0-4306-9694-75c1f47d73b0.png)
+
+8. To confirm you've now got the right branch checked out, open the branch combobox and take a look.
+![image](https://user-images.githubusercontent.com/64556723/221066472-5c1a97b2-e401-4d4f-a03e-afa0a177b2e7.png)
+
+9. Now when you go to push, you'll have see Framework is pushing where we'd like it to go. Push. I should see a new branch on the Framework Remote. And I do! 
+![image](https://user-images.githubusercontent.com/64556723/221066733-48871fce-323b-4663-a4e1-5dbfe8a12d7c.png)
+![image](https://user-images.githubusercontent.com/64556723/221067077-82b1dd86-1d61-4c5d-bf17-3cda7c43d7e2.png)
+
+10. Notice you've still got a change in you Git Changes. This is the Submodule reference. It's no longer referencing the detached headless framework state, it's reference the branch you made and pushed to Remote. Commit this so your remote repository knows where it should look for that repo. 
+![image](https://user-images.githubusercontent.com/64556723/221067241-f3ea3366-0810-4e9a-9af2-ecccf7e1aadb.png)
+![image](https://user-images.githubusercontent.com/64556723/221067281-e4c9032d-9a93-4521-bca1-a87888c32885.png)
 
 
+
+
+ 
