@@ -15,7 +15,8 @@ Easiest fix is to just undo your commit. GitHub desktop has a super convenient u
 
 Notice once you undo, your changes are retained, just no longer committed. Go ahead and add that file to the git ignore, commit the rest of the things you want to commit, and you're done. 
 
-## Case 2: Accidentally committed, pushed to remote. 
+## Case 2: Accidentally committed, pushed to remote branch. 
+Now you've lost the ease of the undo because you've saved you progress to remote. Because this is just a text file, I'm not that worried about having it in the commit history, I just don't want it cluttering the repo. Go ahead and delete that file locally using file explorer, commit that change with an appropriate commit message, and push that commit, effectively undoing your mistake. In that same commit, add the offending file to the .gitignore so this doesn't happen again. You can check that you were successful by checking the files changed tab of your github pull request and verifying you don't see the offending files anymore. 
 
 
 # Binary Files
