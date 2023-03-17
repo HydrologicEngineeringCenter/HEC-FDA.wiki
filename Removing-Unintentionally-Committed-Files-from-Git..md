@@ -1,4 +1,4 @@
-# Intention
+# Introduction
 This document is to show how to remove accidentally committed files from git version control. There's a few different cases where this happens, and different solutions for different mistakes. Here I'll address committing a text or binary file both locally and remote. 
 
 # Text Files
