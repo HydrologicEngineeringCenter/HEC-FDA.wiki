@@ -1,1 +1,0 @@
-This section contains learning resources for prospective developers looking to contribute to HEC-FDA
