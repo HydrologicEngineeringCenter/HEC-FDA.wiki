@@ -1,3 +1,0 @@
-Welcome to the HEC-FDA wiki!
-
-This wiki is intended to be a living resource for documentation of HEC-FDA code for the benefit of developers looking to contribute to the codebase. In contrast to user documentation, programmer documentation will document design decisions, overall architecture, and contributing guidelines. It will also provide learning resources for prospective developers interested in contributing. 
